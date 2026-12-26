@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the original publication below."
+title: "shock-sensitivity"
+abstract: >-
+  Python reimplementation of the shock-sensitivity prediction model of
+  Margelefsky et al. (DSC data and molecular structure).
+type: software
+license: MIT
+repository-code: "https://github.com/jamesbond228/Predicting_Shock_Sensitivity"
+version: 0.1.0
+date-released: 2026-12-26
+authors:
+  - given-names: "K."
+    family-names: "Kajiyama"
+    alias: "jamesbond228"
+preferred-citation:
+  type: article
+  title: "Predicting Shock Sensitivity from Differential Scanning Calorimetry Data and Molecular Structure: Beyond the Yoshida Correlation"
+  authors:
+    - family-names: "Margelefsky"
+      given-names: "Eric L."
+    - family-names: "Dobson"
+      given-names: "Benjamin C."
+    - family-names: "Chen"
+      given-names: "Tao"
+    - family-names: "Afanador"
+      given-names: "Nelson Lee"
+  journal: "Organic Process Research & Development"
+  volume: 29
+  issue: 2
+  start: 418
+  end: 429
+  year: 2025
+  doi: "10.1021/acs.oprd.4c00439"

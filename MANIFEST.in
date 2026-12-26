@@ -1,0 +1,8 @@
+# The sdist ships only the library. The workbook-derived datasets under
+# tests/data stay in the repository and are not redistributed via PyPI.
+include README.md CHANGELOG.md pyproject.toml
+recursive-include src *.py py.typed
+prune tests
+prune scripts
+prune build
+global-exclude __pycache__ *.py[cod]

@@ -1,0 +1,18 @@
+entry,expected_formula,expected_mw,note
+10,H4N2O3,80.04,workbook formula notation
+18,C2HClN2S,120.56,workbook formula corrected
+31,C10H15F6N6OP,380.23,workbook formula notation (HATU)
+33,C12H17F6N6O2P,422.30,workbook formula corrected
+67,CeH8N8O18,548.22,workbook formula corrected (CAN)
+70,C18H25IO2Si,428.39,workbook formula corrected
+74,C8H14NO,140.20,ABNO radical
+76,C16H36ClNO4,341.90,workbook formula typo (C8 -> C16)
+87,CH3ClO2S,114.55,workbook formula notation
+152,C14H14BF4IO2,427.97,workbook formula and MW corrected
+154,CBrN,105.92,workbook formula notation
+175,C7H4N2O4,180.12,workbook formula corrected
+191,H4ClNO,69.49,workbook formula notation
+264,C4H10ClNO2,139.58,workbook formula and MW corrected
+277,H5IO6,227.94,workbook formula corrected (orthoperiodic acid)
+285,C6H14F3NO2S,221.25,workbook formula notation
+288,C5H6Br2N2O2,285.93,workbook formula notation
