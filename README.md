@@ -1,10 +1,27 @@
-# shock-sensitivity
+# Shock Sensitivity Prediction
 
-Python implementation of the shock-sensitivity logistic regression model
-("Shock-Sensitivity Prediction Model", Margelefsky et al., Org. Process Res. Dev. 2025,
-29, 418-429; SI workbook `op4c00439_si_001.xlsx`). This is an independent
-reimplementation and is not affiliated with the original authors.
+A Python implementation of the shock-sensitivity prediction model proposed by Margelefsky et al. (2025).
+("Shock-Sensitivity Prediction Model", Margelefsky et al., Org. Process Res. Dev. 2025, 29, 418-429; SI workbook `op4c00439_si_001.xlsx`)
 
+This package predicts the probability of shock sensitivity of energetic compounds using two types of information:
+
+1. **Molecular structure** — molecular weight, elemental composition, and energetic functional groups.
+2. **DSC measurements** — exothermic enthalpy and decomposition initiation temperature.
+
+Molecular structure information can be provided either as manually calculated molecular descriptors or as a SMILES string (using RDKit).
+
+The model calculates an oxygen-balance-related descriptor (OB100), energetic nitrogen group count (ENG), and DSC-derived features, and applies a logistic regression model to estimate shock-sensitivity probability.
+
+### What can be calculated?
+
+- Shock-sensitivity prediction probability (0–1).
+- Binary classification based on a user-defined probability threshold.
+- Intermediate model parameters, including OB100 and log-transformed exothermic enthalpy.
+- Applicability-domain warnings when input features fall outside the training-data ranges.
+
+**Important:** DSC data are required for prediction. A molecular structure or SMILES string alone is insufficient.
+
+This package reproduces the published model; it does not independently determine experimental shock-test outcomes or guarantee the safety of a compound.
 ## Installation
 
 ```bash
